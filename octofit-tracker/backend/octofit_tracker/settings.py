@@ -79,21 +79,29 @@ WSGI_APPLICATION = 'octofit_tracker.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/4.1/ref/settings/#databases
 
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'djongo',
+#         'NAME': 'octofit_db',
+#         'ENFORCE_SCHEMA': False,
+#         'CLIENT': {
+#             'host': 'localhost',
+#             'port': 27017,
+#         },
+#     }
+# }
+
 DATABASES = {
     'default': {
         'ENGINE': 'djongo',
-        'NAME': 'octofit_db',
+        'NAME': 'useroneg475',  # Replace with your actual DB name
         'ENFORCE_SCHEMA': False,
         'CLIENT': {
-            'host': 'localhost',
-            'port': 27017,
-            'username': '',
-            'password': '',
-            'authSource': 'admin',
-            'authMechanism': 'SCRAM-SHA-1',
-        },
+            'host': "mongodb+srv://useroneg475:qRcdRjvYKia1DUVD@cluster0.zajzczq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+        }
     }
 }
+
 ALLOWED_HOSTS = ['*']
 
 # Password validation
